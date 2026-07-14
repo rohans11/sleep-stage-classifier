@@ -1,0 +1,12 @@
+# Core numerical and ML stack
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# Polysomnography I/O (only needed to load the real Sleep-EDF recordings;
+# the synthetic pipeline and the test suite do not import it)
+mne>=1.5
+
+# Testing
+pytest>=7.0
